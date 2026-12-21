@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Ninth Lantern — a one-room escape</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #0a0f14; height: 100%; }
+  body { display: grid; place-items: center; min-height: 100vh; font-family: Georgia, "Times New Roman", serif; }
+  #stage { width: min(100vw, calc(100vh * 16 / 9)); aspect-ratio: 16 / 9; }
+  canvas { display: block; width: 100%; height: 100%; cursor: pointer; outline: none; }
+  canvas:focus-visible { box-shadow: 0 0 0 3px #e8b34b; }
+</style>
+</head>
+<body>
+<div id="stage">
+  <canvas id="room" width="1280" height="720" tabindex="0"
+    aria-label="The Ninth Lantern escape room. Click objects to examine them, click inventory items to select them, press H for a hint."></canvas>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
